@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виктор Мобил ЕООД</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin:0; padding:0; line-height:1.6; scroll-behavior: smooth; background-color: #f5f5f5;}
+        header { background: linear-gradient(135deg,#0066cc,#004080); color:white; text-align:center; padding:100px 20px;}
+        header h1 { font-size:3rem; margin-bottom:10px; }
+        header p { font-size:1.2rem; }
+        nav { position: sticky; top:0; background-color:#004080; display:flex; justify-content:center; z-index:1000; }
+        nav a { padding:15px 25px; color:white; font-weight:bold; transition:0.3s; }
+        nav a:hover { background-color:#0066cc; }
+        section { padding:60px 20px; max-width:1000px; margin:auto; }
+        h2 { text-align:center; margin-bottom:40px; font-size:2rem; color:#004080; }
+        p { text-align:center; font-size:1rem; color:#333; }
+        .services { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+        .service { flex:1 1 250px; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1); padding:30px 20px; text-align:center; transition: transform 0.3s, box-shadow 0.3s; background-color:#fff; }
+        .service:hover { transform:translateY(-10px); box-shadow:0 8px 25px rgba(0,0,0,0.2); }
+        .service h3 { margin-bottom:10px; color:#0066cc; }
+        form { max-width:600px; margin:auto; }
+        form input, form textarea { width:100%; padding:12px; margin:8px 0 20px 0; border-radius:8px; border:1px solid #ccc; font-size:1rem; }
+        form button { background-color:#0066cc; color:white; padding:12px 30px; border:none; border-radius:8px; cursor:pointer; font-size:1rem; transition:0.3s; }
+        form button:hover { background-color:#004080; }
+        footer { background-color:#004080; color:white; text-align:center; padding:30px 20px; }
+        .contact-info { text-align:center; margin-top:20px; }
+        .contact-info a { color:#0066cc; font-weight:bold; }
+        .call-now, .whatsapp-btn { display:inline-block; padding:12px 25px; border-radius:8px; text-decoration:none; font-weight:bold; margin:10px; transition:0.3s; color:white; }
+        .call-now { background-color:#ff4d4d; }
+        .call-now:hover { background-color:#cc0000; }
+        .whatsapp-btn { background-color:#25D366; }
+        .whatsapp-btn:hover { background-color:#1ebe57; }
+        .social-links { margin-top:15px; text-align:center; }
+        .social-links a { margin:0 10px; color:white; font-size:1.2rem; text-decoration:none; transition:0.3s; }
+        .social-links a:hover { color:#ffcc00; }
+        iframe { width:100%; height:300px; border:0; border-radius:15px; margin-top:20px; }
+        @media(max-width:768px) { header h1 { font-size:2.2rem; } .services { flex-direction:column; align-items:center; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Виктор Мобил ЕООД</h1>
+    <p>Сервиз и пътна помощ в София – винаги на път с Вас!</p>
+</header>
+
+<nav>
+    <a href="#home">Начало</a>
+    <a href="#about">За нас</a>
+    <a href="#services">Услуги</a>
+    <a href="#contact">Контакти</a>
+</nav>
+
+<section id="home">
+    <h2>Добре дошли!</h2>
+    <p>Виктор Мобил ЕООД предлага бърз и надежден сервиз и пътна помощ за всички видове автомобили в София и региона.</p>
+</section>
+
+<section id="about">
+    <h2>За нас</h2>
+    <p>С дългогодишен опит в автомобилната индустрия, ние сме вашият доверен партньор на пътя. Екипът ни е готов да помогне навсякъде в София.</p>
+</section>
+
+<section id="services">
+    <h2>Нашите услуги</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Пътна помощ</h3>
+            <p>24/7 пътна помощ при аварии, повреди и катастрофи в София и региона.</p>
+        </div>
+        <div class="service">
+            <h3>Автосервиз</h3>
+            <p>Ремонт, поддръжка и диагностика на всички марки автомобили в нашия сервиз.</p>
+        </div>
+        <div class="service">
+            <h3>Транспорт на автомобили</h3>
+            <p>Безопасен и бърз превоз на автомобила до сервиз или друг адрес.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Свържете се с нас</h2>
+    <p class="contact-info">
+        Телефон: <a href="tel:+359889358288">0889 35 82 88</a> |
+        Имейл: <a href="mailto:info@viktormobil.bg">info@viktormobil.bg</a>
+    </p>
+
+    <a href="tel:+359889358288" class="call-now">Обади се сега</a>
+    <a href="https://wa.me/359889358288" class="whatsapp-btn" target="_blank">WhatsApp</a>
+
+    <form>
+        <input type="text" placeholder="Вашето име" required>
+        <input type="email" placeholder="Вашият имейл" required>
+        <textarea rows="5" placeholder="Вашето съобщение" required></textarea>
+        <button type="submit">Изпрати</button>
+    </form>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2900.123456!2d23.321!3d42.697!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40aa859a4b36c21f%3A0xabcdef123456789!2sSofia%2C%20Bulgaria!5e0!3m2!1sen!2sbg!4v1612345678901!5m2!1sen!2sbg" allowfullscreen="" loading="lazy"></iframe>
+
+    <div class="social-links">
+        <!-- Facebook Page Plugin -->
+        <div id="fb-root"></div>
+        <script async defer crossorigin="anonymous" 
+            src="https://connect.facebook.net/bg_BG/sdk.js#xfbml=1&version=v17.0" nonce="FBSDK">
+        </script>
+
+        <div class="fb-page" 
+             data-href="https://www.facebook.com/100063795587557" 
+             data-tabs="timeline" 
+             data-width="340" 
+             data-height="500" 
+             data-small-header="false" 
+             data-adapt-container-width="true" 
+             data-hide-cover="false" 
+             data-show-facepile="true">
+            <blockquote cite="https://www.facebook.com/100063795587557" class="fb-xfbml-parse-ignore">
+                <a href="https://www.facebook.com/100063795587557">Виктор Мобил ЕООД</a>
+            </blockquote>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Виктор Мобил ЕООД | Всички права запазени</p>
+</footer>
+
+</body>
+</html>
